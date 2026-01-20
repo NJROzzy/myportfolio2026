@@ -1,0 +1,60 @@
+[
+    { "name": "Python", "icon": "https://img.icons8.com/color/48/000000/python--v1.png" },
+    { "name": "Java", "icon": "https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" },
+    {
+        "name": "C++",
+        "icon": "https://img.icons8.com/color/48/000000/c-plus-plus-logo.png"
+      },      
+    { "name": "SQL", "icon": "https://img.icons8.com/color/48/000000/sql.png" },
+    { "name": "Swift", "icon": "https://img.icons8.com/color/48/000000/swift.png" },
+  
+    { "name": "Machine Learning", "icon": "https://img.icons8.com/color/48/000000/artificial-intelligence.png" },
+    { "name": "ML for Robotics (MuJoCo)", "icon": "https://img.icons8.com/color/48/000000/robot-2.png" },
+    { "name": "Data Analysis", "icon": "https://img.icons8.com/color/48/000000/combo-chart--v1.png" },
+  
+    { "name": "Flutter / Dart", "icon": "https://img.icons8.com/color/48/000000/flutter.png" },
+    { "name": "Django REST Framework", "icon": "https://img.icons8.com/color/48/000000/api-settings.png" },
+  
+    { "name": "PostgreSQL", "icon": "https://img.icons8.com/color/48/000000/postgreesql.png" },
+    { "name": "Snowflake", "icon": "https://img.icons8.com/color/48/000000/snowflake.png" },
+  
+    { "name": "Docker", "icon": "https://img.icons8.com/color/48/000000/docker.png" },
+    { "name": "Git & Version Control", "icon": "https://img.icons8.com/color/48/000000/git.png" },
+  
+    { "name": "AWS EC2", "icon": "https://img.icons8.com/color/48/000000/amazon-web-services.png" },
+    { "name": "Microsoft Azure", "icon": "https://img.icons8.com/color/48/000000/azure-1.png" },
+    { "name": "Google Cloud Platform", "icon": "https://img.icons8.com/color/48/000000/google-cloud.png" },
+  
+    { "name": "Linux (Ubuntu)", "icon": "https://img.icons8.com/color/48/000000/linux--v1.png" },
+    { "name": "macOS", "icon": "https://img.icons8.com/color/48/000000/mac-os.png" },
+    { "name": "Windows", "icon": "https://img.icons8.com/color/48/000000/windows-logo.png" },
+  
+    { "name": "Networking & Security Fundamentals", "icon": "https://img.icons8.com/color/48/000000/shield.png" },
+    { "name": "TCP/IP · DNS · VPN · SSL/TLS", "icon": "https://img.icons8.com/color/48/000000/network.png" },
+        {
+          "name": "Go (Golang)",
+          "icon": "https://img.icons8.com/color/48/000000/golang.png"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "https://img.icons8.com/color/48/000000/typescript.png"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "https://img.icons8.com/color/48/000000/mongodb.png"
+        },
+        {
+          "name": "Express.js",
+          "icon": "https://img.icons8.com/fluency/48/000000/node-js.png"
+        },
+        {
+          "name": "React.js",
+          "icon": "https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-react-a-javascript-library-for-building-user-interfaces-logo-color-tal-revivo.png"
+        },
+        {
+          "name": "Node.js",
+          "icon": "https://img.icons8.com/color/48/000000/nodejs.png"
+        }
+      ]
+      
+  

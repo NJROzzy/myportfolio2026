@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Tutor AI – Intelligent Learning Platform",
+    "category": "ai fullstack",
+    "desc": "Voice-first AI tutoring platform integrating Whisper STT and Coqui TTS with a deterministic LLM pipeline. Built full-stack using Flutter, Django REST, PostgreSQL, Docker, and AWS EC2.",
+    "image": "/assets/images/projects/tutorai.png"
+  },
+  {
+    "name": "Machine Learning for Robotics",
+    "category": "robotics ai",
+    "desc": "Implemented and evaluated learning-based approaches for robotic manipulation in MuJoCo, focusing on robustness, control strategies, and reproducible experimentation (WPI – ML for Robotics).",
+    "image": "/assets/images/projects/robotics.png"
+  },
+  {
+    "name": "Medical ML – RCC Tumor Size Prediction",
+    "category": "ai",
+    "desc": "Built and compared ANN, DNN, and XGBoost models to predict RCC tumor size, achieving 76% accuracy and contributing to an IEEE-style research paper.",
+    "image": "/assets/images/projects/medical-ml.png"
+  }
+]

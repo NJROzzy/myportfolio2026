@@ -1,0 +1,26 @@
+[
+  {
+    "image": "azure-cloud-workshop",
+    "name": "Azure Cloud Workshop",
+    "issuer": "Microsoft",
+    "issued": "2024",
+    "expires": "",
+    "credentialId": "",
+    "desc": "Hands-on workshop covering cloud fundamentals, compute, networking, and deployment concepts in Microsoft Azure.",
+    "links": {
+      "credential": "https://github.com/NJROzzy"
+    }
+  },
+  {
+    "image": "machine-learning-iitm",
+    "name": "Machine Learning",
+    "issuer": "IIT Madras (IITM)",
+    "issued": "2024",
+    "expires": "",
+    "credentialId": "",
+    "desc": "Completed training covering core machine learning concepts, model evaluation, and practical implementation fundamentals.",
+    "links": {
+      "credential": "https://github.com/NJROzzy"
+    }
+  }
+]

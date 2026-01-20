@@ -1,0 +1,20 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Worcester",
+			"country": {
+				"code": "US",
+				"name": "United States"
+			},
+			"subdivision": {
+				"code": "MA",
+				"name": "Massachusetts"
+			},
+			"timezone": "America/New_York",
+			"latitude": 42.3091,
+			"longitude": -71.8001,
+			"postalCode": "01606"
+		},
+		"timestamp": 1768944755399
+	}
+}
