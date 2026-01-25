@@ -39,9 +39,9 @@ $(document).ready(function () {
 
     // <!-- emailjs to mail contact form data -->
     $("#contact-form").submit(function (event) {
-        emailjs.init("UogjgXfUmzYkSGhK0");
+        emailjs.init("em99fVgSAqEZFRzx8");
 
-        emailjs.sendForm('service_nr2lale', 'template_c35rrsi', '#contact-form')
+        emailjs.sendForm('service_9u2kllo', 'template_5i7vdur', '#contact-form')
             .then(function (response) {
                 console.log('SUCCESS!', response.status, response.text);
                 document.getElementById("contact-form").reset();
